@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 570" role="img" aria-labelledby="diagram-title diagram-desc" class="explain-svg"><title id="diagram-title">三个解锁场景，三种材料来源</title><desc id="diagram-desc">数据盘自动解锁依赖本机运行环境，移动盘使用适用密码等凭据，网络解锁在启动前依赖 WDS 服务端与本机 TPM 两侧材料。</desc><style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+@media (prefers-color-scheme: dark) { :root  {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+ }svg { background: var(--cp-bg-elevated); }</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="var(--cp-accent)"/></marker></defs><g font-family="Segoe UI, Aptos, Calibri, sans-serif"><text x="24" y="40" text-anchor="start" font-size="18" font-weight="700" fill="var(--cp-accent)">先问：发生在哪个阶段？钥匙来自哪里？</text><rect x="24" y="68" width="220" height="135" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="134.0" y="100" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">D 盘自动解锁</text><text x="134.0" y="127" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">Windows 已运行</text><text x="134.0" y="152" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">本机受保护材料</text><text x="134.0" y="177" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">换电脑不保证自动</text><rect x="270" y="68" width="220" height="135" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="380.0" y="100" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">U 盘解锁</text><text x="380.0" y="127" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">适用系统中访问</text><text x="380.0" y="152" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">密码 / 证书 / 恢复</text><text x="380.0" y="177" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">目标设备需兼容</text><rect x="516" y="68" width="220" height="135" rx="12" fill="var(--cp-accent-soft)" stroke="var(--cp-accent)" stroke-width="2"/><text x="626.0" y="100" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-accent)">Network Unlock</text><text x="626.0" y="127" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">Windows 启动前</text><text x="626.0" y="152" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">有线固件网络</text><text x="626.0" y="177" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">不是用户 VPN</text><text x="24" y="261" text-anchor="start" font-size="18" font-weight="700" fill="var(--cp-accent)">网络入口：服务器和 TPM 共同参与</text><rect x="24" y="286" width="260" height="115" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="154.0" y="318" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">UEFI 客户端</text><text x="154.0" y="345" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">获取地址，发送保护请求</text><text x="154.0" y="370" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">持有服务端公共证书</text><rect x="476" y="286" width="260" height="115" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="606.0" y="318" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">WDS Provider</text><text x="606.0" y="345" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">用对应私钥处理请求</text><text x="606.0" y="370" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">安全返回网络材料</text><path d="M284,321 L476,321" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><text x="380" y="307" text-anchor="middle" font-size="16" font-weight="600" fill="var(--cp-accent)">保护请求 →</text><path d="M476,376 L284,376" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><text x="380" y="362" text-anchor="middle" font-size="16" font-weight="600" fill="var(--cp-accent)">← 会话保护的回复</text><rect x="24" y="449" width="260" height="87" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="154.0" y="481" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">本机 TPM 材料</text><text x="154.0" y="508" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">还需要本机这一侧</text><rect x="476" y="449" width="260" height="87" rx="12" fill="var(--cp-accent-soft)" stroke="var(--cp-accent)" stroke-width="2"/><text x="606.0" y="481" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-accent)">组合后解锁卷</text><text x="606.0" y="508" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">不是广播 FVEK / 恢复密码</text><path d="M154,401 L154,449" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><path d="M284,492 L476,492" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><text x="380" y="478" text-anchor="middle" font-size="16" font-weight="600" fill="var(--cp-accent)">两侧配合</text></g></svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" role="img" aria-labelledby="diagram-title diagram-desc" class="explain-svg"><title id="diagram-title">变更与退役：先看改变哪一层</title><desc id="diagram-desc">改 PIN 改外层入口，改算法涉及数据转换，换平台改管理和托管，退役要验证设备实际处置及数据密钥副本。删除对象不等于清除数据。</desc><style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+@media (prefers-color-scheme: dark) { :root  {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+ }svg { background: var(--cp-bg-elevated); }</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="var(--cp-accent)"/></marker></defs><g font-family="Segoe UI, Aptos, Calibri, sans-serif"><text x="24" y="40" text-anchor="start" font-size="18" font-weight="700" fill="var(--cp-accent)">同样叫“变更”，操作范围却不同</text><rect x="24" y="70" width="220" height="110" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="134.0" y="102" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">修改 PIN</text><text x="134.0" y="129" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">保护器外层</text><text x="134.0" y="154" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">通常不重写全部数据</text><rect x="270" y="70" width="220" height="110" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="380.0" y="102" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">修改软件算法</text><text x="380.0" y="129" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">数据转换底座</text><text x="380.0" y="154" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">需要受控重转换</text><rect x="516" y="70" width="220" height="110" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="626.0" y="102" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">更换管理平台</text><text x="626.0" y="129" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">策略 / 恢复托管</text><text x="626.0" y="154" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">通常不必重转换</text><text x="24" y="246" text-anchor="start" font-size="18" font-weight="700" fill="var(--cp-accent)">交接或退役：把四条线分别做完</text><rect x="24" y="273" width="338" height="112" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="193.0" y="305" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">数据线</text><text x="193.0" y="332" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">保留要求、业务副本</text><text x="193.0" y="357" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">处理范围与验证</text><rect x="398" y="273" width="338" height="112" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="567.0" y="305" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">密钥线</text><text x="567.0" y="332" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">当前入口、恢复记录</text><text x="567.0" y="357" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">私钥与历史副本</text><rect x="24" y="420" width="338" height="112" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="193.0" y="452" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">管理线</text><text x="193.0" y="479" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">新策略、新库与读取权限</text><text x="193.0" y="504" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">最后清理旧链</text><rect x="398" y="420" width="338" height="112" rx="12" fill="var(--cp-accent-soft)" stroke="var(--cp-accent)" stroke-width="2"/><text x="567.0" y="452" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-accent)">设备线</text><text x="567.0" y="479" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">命令真的收到并执行？</text><text x="567.0" y="504" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">逐卷确认实际结果</text><text x="380" y="591" text-anchor="middle" font-size="24" font-weight="700" fill="var(--cp-danger)">删除门户对象 ≠ 清除设备数据</text><text x="380" y="623" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">清 TPM / 删云记录 / 快速格式化，都不能单独证明安全退役。</text></g></svg>

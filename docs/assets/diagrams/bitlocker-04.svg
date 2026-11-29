@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 570" role="img" aria-labelledby="diagram-title diagram-desc" class="explain-svg"><title id="diagram-title">企业保护的三层：意图、执行、证明</title><desc id="diagram-desc">策略是管理意图，设备执行配置并进行恢复托管与保护激活，平台报表展示收到的结果。任何箭头都可能成为故障断点。</desc><style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+@media (prefers-color-scheme: dark) { :root  {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+ }svg { background: var(--cp-bg-elevated); }</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="var(--cp-accent)"/></marker></defs><g font-family="Segoe UI, Aptos, Calibri, sans-serif"><text x="24" y="40" text-anchor="start" font-size="18" font-weight="700" fill="var(--cp-accent)">控制面：告诉设备应该怎样</text><rect x="24" y="66" width="210" height="85" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="129.0" y="98" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">策略来源</text><text x="129.0" y="125" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">GPO / Intune / CM</text><rect x="274" y="66" width="210" height="85" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="379.0" y="98" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">分配与同步</text><text x="379.0" y="125" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">正确设备真正收到</text><rect x="524" y="66" width="212" height="85" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="630.0" y="98" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">有效配置</text><text x="630.0" y="125" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">处理设置与冲突</text><path d="M234,108 L274,108" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><path d="M484,108 L524,108" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><text x="24" y="213" text-anchor="start" font-size="18" font-weight="700" fill="var(--cp-accent)">设备面：收到要求，不等于已经完成</text><rect x="24" y="239" width="210" height="108" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="129.0" y="271" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">本机执行</text><text x="129.0" y="298" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">任务 / 前提 / 启用</text><text x="129.0" y="323" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">保留完整错误</text><rect x="274" y="239" width="210" height="108" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="379.0" y="271" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">恢复托管</text><text x="379.0" y="298" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">当前 ID 的记录</text><text x="379.0" y="323" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">进入真实恢复库</text><rect x="524" y="239" width="212" height="108" rx="12" fill="var(--cp-accent-soft)" stroke="var(--cp-accent)" stroke-width="2"/><text x="630.0" y="271" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-accent)">转换与激活</text><text x="630.0" y="298" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">加密与保护状态</text><text x="630.0" y="323" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">分别验证</text><path d="M630,151 L630,180 L129,180 L129,239" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><path d="M234,293 L274,293" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><path d="M484,293 L524,293" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><text x="24" y="409" text-anchor="start" font-size="18" font-weight="700" fill="var(--cp-accent)">证明层：报表有范围，也有时间差</text><rect x="24" y="435" width="320" height="105" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="184.0" y="467" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">本机 + 恢复库证据</text><text x="184.0" y="494" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">实际状态、匹配记录、权限</text><rect x="416" y="435" width="320" height="105" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="576.0" y="467" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">平台报表</text><text x="576.0" y="494" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">收到的结果及更新时间</text><path d="M630,347 L630,385 L576,385 L576,435" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><path d="M344,487 L416,487" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrow)"/><text x="380" y="474" text-anchor="middle" font-size="16" font-weight="600" fill="var(--cp-accent)">关联</text></g></svg>

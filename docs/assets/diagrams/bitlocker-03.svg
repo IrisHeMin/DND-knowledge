@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" role="img" aria-labelledby="diagram-title diagram-desc" class="explain-svg"><title id="diagram-title">部署验收：100% 只是四张收据中的一张</title><desc id="diagram-desc">方法与范围、转换完成、保护开启和独立恢复能力必须分别核验。四项都成立才形成部署闭环。</desc><style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+@media (prefers-color-scheme: dark) { :root  {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+ }svg { background: var(--cp-bg-elevated); }</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="var(--cp-accent)"/></marker></defs><g font-family="Segoe UI, Aptos, Calibri, sans-serif"><text x="24" y="40" text-anchor="start" font-size="18" font-weight="700" fill="var(--cp-accent)">不是一个绿色图标，而是四项独立证据</text><rect x="24" y="70" width="338" height="125" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="193.0" y="102" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">01 · 方法与范围</text><text x="193.0" y="129" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">算法是不是目标值？</text><text x="193.0" y="154" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">C / D / 可移动卷分别覆盖？</text><rect x="398" y="70" width="338" height="125" rx="12" fill="var(--cp-accent-soft)" stroke="var(--cp-accent)" stroke-width="2"/><text x="567.0" y="102" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-accent)">02 · 转换完成</text><text x="567.0" y="129" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">目标范围转换到 100%</text><text x="567.0" y="154" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">已用空间 ≠ 整个卷</text><rect x="24" y="230" width="338" height="125" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="193.0" y="262" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">03 · 保护开启</text><text x="193.0" y="289" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">正常保护器符合要求</text><text x="193.0" y="314" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">不是暂停 / 等待激活</text><rect x="398" y="230" width="338" height="125" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="567.0" y="262" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">04 · 独立恢复能力</text><text x="567.0" y="289" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">设备外记录匹配当前 ID</text><text x="567.0" y="314" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">授权人员实际能检索</text><path d="M193,355 L193,382 L380,382 L380,410" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><path d="M567,355 L567,382 L380,382" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><rect x="135" y="410" width="490" height="48" rx="12" fill="var(--cp-accent-soft)" stroke="var(--cp-accent)" stroke-width="2"/><text x="380.0" y="442" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-accent)">四项分别核验，才是完整交付</text></g></svg>

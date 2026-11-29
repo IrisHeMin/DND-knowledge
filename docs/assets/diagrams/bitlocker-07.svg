@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" role="img" aria-labelledby="diagram-title diagram-desc" class="explain-svg"><title id="diagram-title">按卡点排障：哪一层失败，就先看哪一层</title><desc id="diagram-desc">将没有加密、保护关闭、启动恢复以及解锁后失败分层。每层对应自己的证据和最小动作，避免用万能命令同时改变多层。</desc><style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+@media (prefers-color-scheme: dark) { :root  {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+ }svg { background: var(--cp-bg-elevated); }</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="var(--cp-accent)"/></marker></defs><g font-family="Segoe UI, Aptos, Calibri, sans-serif"><text x="24" y="40" text-anchor="start" font-size="18" font-weight="700" fill="var(--cp-accent)">先确认数据与恢复退路，再读取状态</text><rect x="24" y="72" width="310" height="92" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="179.0" y="104" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">没开始加密</text><text x="179.0" y="131" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">管理 / 启用环节</text><rect x="426" y="72" width="310" height="92" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="581.0" y="104" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">分配、同步、CSP、任务</text><text x="581.0" y="131" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">找第一个没有完成的箭头</text><path d="M334,118 L426,118" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><rect x="24" y="202" width="310" height="92" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="179.0" y="234" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">100%，但 Protection Off</text><text x="179.0" y="261" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">保护激活环节</text><rect x="426" y="202" width="310" height="92" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="581.0" y="234" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">维护暂停？等待激活？</text><text x="581.0" y="261" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">核对保护器、托管与窗口</text><path d="M334,248 L426,248" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><rect x="24" y="332" width="310" height="92" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="179.0" y="364" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">每次启动要求恢复</text><text x="179.0" y="391" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">正常授权环节</text><rect x="426" y="332" width="310" height="92" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="581.0" y="364" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">TPM、启动条件、保护器</text><text x="581.0" y="391" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">关联近期变更与完整消息</text><path d="M334,378 L426,378" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><rect x="24" y="462" width="310" height="92" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="179.0" y="494" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">已经解锁，仍不能使用</text><text x="179.0" y="521" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">后续启动 / 存储 / 应用</text><rect x="426" y="462" width="310" height="92" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="581.0" y="494" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">按新断点收集证据</text><text x="581.0" y="521" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">不要继续把失败当成密码错</text><path d="M334,508 L426,508" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><text x="380" y="604" text-anchor="middle" font-size="18" font-weight="600" fill="var(--cp-accent)">Expected → Unexpected → 原始证据 → 最小动作 → 原目标验收</text></g></svg>

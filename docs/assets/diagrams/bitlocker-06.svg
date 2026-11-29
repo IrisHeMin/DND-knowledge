@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" role="img" aria-labelledby="diagram-title diagram-desc" class="explain-svg"><title id="diagram-title">暂停保护与完整解密：改变的不是同一层</title><desc id="diagram-desc">正常保护限制取得密钥。暂停保护可留下 Clear-key 临时入口，但卷数据仍为密文。完整解密则把数据转换为明文。</desc><style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+@media (prefers-color-scheme: dark) { :root  {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+ }svg { background: var(--cp-bg-elevated); }</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="var(--cp-accent)"/></marker></defs><g font-family="Segoe UI, Aptos, Calibri, sans-serif"><text x="24" y="40" text-anchor="start" font-size="18" font-weight="700" fill="var(--cp-accent)">暂停改入口；解密改数据。不要只看它们都能顺利开机。</text><rect x="24" y="72" width="220" height="92" rx="12" fill="var(--cp-accent-soft)" stroke="var(--cp-accent)" stroke-width="2"/><text x="134.0" y="104" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-accent)">正常保护</text><text x="134.0" y="131" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">满足正常保护器条件</text><rect x="270" y="72" width="220" height="92" rx="12" fill="var(--cp-surface)" stroke="var(--cp-danger)" stroke-width="2"/><text x="380.0" y="104" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-danger)">暂停保护</text><text x="380.0" y="131" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">可能有临时 Clear-key 入口</text><rect x="516" y="72" width="220" height="92" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="626.0" y="104" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">完整解密</text><text x="626.0" y="131" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">执行数据转换</text><path d="M134,164 L134,214" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><path d="M380,164 L380,214" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><path d="M626,164 L626,214" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><rect x="24" y="214" width="220" height="100" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="134.0" y="246" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">磁盘数据：密文</text><text x="134.0" y="273" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">正常钥匙路径受约束</text><rect x="270" y="214" width="220" height="100" rx="12" fill="var(--cp-surface)" stroke="var(--cp-danger)" stroke-width="2"/><text x="380.0" y="246" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-danger)">磁盘数据：仍是密文</text><text x="380.0" y="273" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">但离线保护已经减弱</text><rect x="516" y="214" width="220" height="100" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="626.0" y="246" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">完成后：明文</text><text x="626.0" y="273" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">原卷加密保护不再存在</text><text x="24" y="377" text-anchor="start" font-size="18" font-weight="700" fill="var(--cp-accent)">批准维护：控制窗口，恢复正常保护，再验收</text><rect x="24" y="403" width="220" height="62" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="134.0" y="435" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">先验证外部恢复记录</text><rect x="270" y="403" width="220" height="62" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="380.0" y="435" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">维护中控制暂停窗口</text><rect x="516" y="403" width="220" height="62" rx="12" fill="var(--cp-accent-soft)" stroke="var(--cp-accent)" stroke-width="2"/><text x="626.0" y="435" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-accent)">恢复保护 + 正常启动</text><path d="M244,434 L270,434" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><path d="M490,434 L516,434" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/></g></svg>

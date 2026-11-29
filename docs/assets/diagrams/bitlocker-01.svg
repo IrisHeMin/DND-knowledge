@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 610" role="img" aria-labelledby="diagram-title diagram-desc" class="explain-svg"><title id="diagram-title">三层钥匙：多个入口，共用一套数据密钥</title><desc id="diagram-desc">TPM、TPM 加 PIN 或匹配恢复密码各自提供通往 VMK 的入口。VMK 解开 FVEK，FVEK 处理卷数据。没有有效入口时，拆盘不会自动得到密钥。</desc><style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+@media (prefers-color-scheme: dark) { :root  {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+ }svg { background: var(--cp-bg-elevated); }</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="var(--cp-accent)"/></marker></defs><g font-family="Segoe UI, Aptos, Calibri, sans-serif"><text x="24" y="42" text-anchor="start" font-size="18" font-weight="700" fill="var(--cp-accent)">① 正常入口与恢复入口，是不同的授权路径</text><rect x="24" y="66" width="220" height="96" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="134.0" y="98" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">TPM</text><text x="134.0" y="125" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">满足平台条件</text><text x="134.0" y="150" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">可以透明启动</text><rect x="270" y="66" width="220" height="96" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="380.0" y="98" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">TPM + PIN</text><text x="380.0" y="125" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">平台条件 + 用户因素</text><text x="380.0" y="150" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">两者同时成立</text><rect x="516" y="66" width="220" height="96" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="626.0" y="98" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">恢复密码</text><text x="626.0" y="125" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">匹配当前恢复入口</text><text x="626.0" y="150" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">独立替代路径</text><path d="M134,162 L134,198 L380,198 L380,224" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><path d="M380,162 L380,224" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><path d="M626,162 L626,198 L380,198" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><rect x="240" y="224" width="280" height="82" rx="12" fill="var(--cp-accent-soft)" stroke="var(--cp-accent)" stroke-width="2"/><text x="380.0" y="256" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-accent)">VMK · 卷主密钥</text><text x="380.0" y="283" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">保护下面的数据钥匙</text><path d="M380,306 L380,352" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><text x="490" y="336" text-anchor="middle" font-size="16" font-weight="600" fill="var(--cp-accent)">解开受保护的 FVEK</text><rect x="240" y="352" width="280" height="82" rx="12" fill="var(--cp-accent-soft)" stroke="var(--cp-accent)" stroke-width="2"/><text x="380.0" y="384" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-accent)">FVEK · 数据密钥</text><text x="380.0" y="411" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">负责卷数据的加解密</text><path d="M380,434 L380,468" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><rect x="24" y="468" width="338" height="96" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="193.0" y="500" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">磁盘上：密文</text><text x="193.0" y="527" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">拿到硬盘 ≠ 拿到有效钥匙</text><rect x="398" y="468" width="338" height="96" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="567.0" y="500" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">正常读写：可用内容</text><text x="567.0" y="527" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">卷解锁后，应用透明访问</text><path d="M380,468 L193,468" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><path d="M380,468 L567,468" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><text x="380" y="595" text-anchor="middle" font-size="18" font-weight="600" fill="var(--cp-accent)">改 PIN 通常改外层保护，不需要重写整个卷的数据。</text></g></svg>

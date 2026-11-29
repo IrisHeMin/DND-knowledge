@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 690" role="img" aria-labelledby="diagram-title diagram-desc" class="explain-svg"><title id="diagram-title">开机的两个关口：先解锁卷，再登录用户</title><desc id="diagram-desc">固件加载启动组件。安全启动控制执行，启动度量参与授权。TPM 路径成功则解锁卷，否则可使用匹配恢复入口。之后才进入 Windows 登录。</desc><style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+@media (prefers-color-scheme: dark) { :root  {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+ }svg { background: var(--cp-bg-elevated); }</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="var(--cp-accent)"/></marker></defs><g font-family="Segoe UI, Aptos, Calibri, sans-serif"><text x="24" y="40" text-anchor="start" font-size="18" font-weight="700" fill="var(--cp-accent)">启动前 · 先让系统有能力读取 Windows 卷</text><rect x="24" y="65" width="280" height="85" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="164.0" y="97" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">固件 / EFI</text><text x="164.0" y="124" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">加载启动组件</text><rect x="456" y="65" width="280" height="85" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="596.0" y="97" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">启动管理器</text><text x="596.0" y="124" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">识别卷与可用保护器</text><path d="M304,106 L456,106" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><text x="380" y="93" text-anchor="middle" font-size="16" font-weight="600" fill="var(--cp-accent)">加载</text><rect x="24" y="184" width="320" height="92" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="184.0" y="216" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">Secure Boot</text><text x="184.0" y="243" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">这段启动代码能否执行？</text><rect x="416" y="184" width="320" height="92" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="576.0" y="216" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">启动度量 / PCR</text><text x="576.0" y="243" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">实际测量到什么状态？</text><path d="M596,150 L596,184" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrow)"/><path d="M164,150 L164,184" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrow)"/><rect x="170" y="324" width="420" height="90" rx="12" fill="var(--cp-accent-soft)" stroke="var(--cp-accent)" stroke-width="2"/><text x="380.0" y="356" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-accent)">保护器授权</text><text x="380.0" y="383" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">TPM 条件；TPM + PIN 还需用户因素</text><path d="M576,276 L576,299 L460,299 L460,324" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrow)"/><rect x="24" y="462" width="320" height="90" rx="12" fill="var(--cp-accent-soft)" stroke="var(--cp-accent)" stroke-width="2"/><text x="184.0" y="494" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-accent)">卷解锁成功</text><text x="184.0" y="521" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">建立数据密钥上下文</text><rect x="416" y="462" width="320" height="90" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="576.0" y="494" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">匹配的恢复入口</text><text x="576.0" y="521" text-anchor="middle" font-size="17" font-weight="400" fill="var(--cp-text-muted)">正常路径失败时的替代入口</text><path d="M270,414 L270,438 L184,438 L184,462" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><text x="213" y="436" text-anchor="middle" font-size="16" font-weight="600" fill="var(--cp-accent)">成功</text><path d="M490,414 L490,438 L576,438 L576,462" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><text x="550" y="436" text-anchor="middle" font-size="16" font-weight="600" fill="var(--cp-accent)">失败</text><path d="M416,507 L344,507" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/><text x="380" y="494" text-anchor="middle" font-size="16" font-weight="600" fill="var(--cp-accent)">有效凭据</text><text x="24" y="596" text-anchor="start" font-size="18" font-weight="700" fill="var(--cp-accent)">Windows 运行阶段 · 这是另一个关口</text><rect x="170" y="614" width="420" height="62" rx="12" fill="var(--cp-surface)" stroke="var(--cp-border-strong)" stroke-width="2"/><text x="380.0" y="646" text-anchor="middle" font-size="20" font-weight="700" fill="var(--cp-text)">Windows 登录 → 权限 → 文件访问</text><path d="M184,552 L184,579 L380,579 L380,614" fill="none" stroke="var(--cp-accent)" stroke-width="2.5" marker-end="url(#arrow)"/></g></svg>

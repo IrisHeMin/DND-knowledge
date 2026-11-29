@@ -6,8 +6,10 @@
 
 阅读网站：https://irishemin.github.io/DND-knowledge/
 
-每期包含一分钟摘要、虚构教学故事、三幕图解、流程、对比表、
+每期包含一分钟摘要、专属 SVG 机制图、虚构教学故事、流程、对比表、
 分章后的完整讲解、复习问题及完整参考 URL。
+图解优先展示，可放大或下载；故事、步骤、表格、完整正文及参考资料
+默认折叠，按需展开。章节锚点会自动展开对应内容。
 `docs/articles` 同时提供 Markdown 版本，GitHub 可渲染 Mermaid 流程图。
 
 - [第 01 期：电脑有登录密码，为什么还需要 BitLocker？](docs/articles/bitlocker-01.md)
